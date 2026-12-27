@@ -19,3 +19,4 @@
 @media(max-width:620px){.all-tools-grid{grid-template-columns:1fr}.all-tool-card{min-height:74px;padding:11px 12px}.all-tool-card strong{font-size:12px}}
 .all-tools-page{min-height:calc(100vh - 78px);background:radial-gradient(ellipse at 0% 45%,rgba(255,224,218,.9) 0,rgba(255,237,233,.52) 30%,transparent 58%),radial-gradient(ellipse at 100% 72%,rgba(229,220,248,.88) 0,rgba(241,236,251,.5) 31%,transparent 58%),#fcfcfd!important}
 .all-tools-categories button:first-child:not(.active){color:#273340;background:transparent;border-color:transparent;box-shadow:none}
+.all-tools-category:last-of-type .ref-tool-icon{background:linear-gradient(140deg,#e779a2,#cb4f7c);color:#fff}
